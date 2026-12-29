@@ -122,6 +122,13 @@ class Studio(Editor):
         right.addWidget(self.button("Clear recent", self.clear_recent))
         return page
 
+    def about(self):
+        QMessageBox.about(self, "About Edit PDF",
+            "Edit PDF\nCopyright (C) 2026 Hemakanth Natkunaraja\n"
+            "https://github.com/hemakanth-56/edit-pdf\n\n"
+            "Licensed under AGPL-3.0 with an attribution term (see NOTICE).\n"
+            "Provided without any warranty.")
+    
     def show_editor(self, on):
         self.stack.setCurrentIndex(int(on))
         for w in [self.dock, self.bar, *[t for t in self.findChildren(type(self.bar))]]:
