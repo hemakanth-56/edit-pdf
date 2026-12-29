@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Hemakanth Natkunaraja
+# SPDX-License-Identifier: AGPL-3.0-only (with attribution term, see NOTICE)
+
 """Cross-platform PDF editor.
 Install: pip install "PyMuPDF>=1.24.2" PySide6
 Run:     python pdf_editor.py
