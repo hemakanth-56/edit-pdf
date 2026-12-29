@@ -1,3 +1,6 @@
+# Copyright (C) 2026 Hemakanth Natkunaraja
+# SPDX-License-Identifier: AGPL-3.0-only (with attribution term, see NOTICE)
+
 """Edit PDF: home screen and tools on top of pdf_editor.py (keep both files together).
 pip install "PyMuPDF>=1.25.5" PySide6 pdf2docx openpyxl
 """
