@@ -19,5 +19,6 @@ OCR needs Tesseract; Office to PDF needs LibreOffice.
 ## Status
 Early version. Keep a copy of your original files.
 
-## Licence
-AGPL-3.0 (required by PyMuPDF).
+## Licence and credit
+Copyright (C) 2026 Hemakanth Natkunaraja. AGPL-3.0 with an attribution term; see [NOTICE](NOTICE).
+Commercial reuse is allowed if you follow the AGPL and credit the author.
