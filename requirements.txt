@@ -1,0 +1,4 @@
+PyMuPDF>=1.25.5
+PySide6
+pdf2docx
+openpyxl
